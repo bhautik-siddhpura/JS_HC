@@ -1,0 +1,36 @@
+
+//  ============================================================================
+//        How js make all element(div,h1,input) and then how add them into page
+//  ============================================================================
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chai aur code </title>
+</head>
+<body style="background-color: #212121; color: #fff;">
+    
+</body>
+<script>
+    const div = document.createElement('div')
+    console.log(div);
+    div.className = "my_class"
+    div.id = Math.round(Math.random() * 10 + 1)
+    div.setAttribute("title", "generated title")
+    div.style.backgroundColor = "green"
+    div.style.padding = "12px"
+    // div.innerText = "Jay Shree Ganesha"
+    // ------------ Not It ------------
+
+    const addText = document.createTextNode("Jay Shree Ganesha")
+    div.appendChild(addText)
+    // ------------ Use It -- what you want to write in div area ------------
+
+    document.body.appendChild(div)
+    // ------------ After use that div add into page ------------
+
+</script>
+</html>

@@ -1,0 +1,26 @@
+
+
+        body{
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        button{
+            cursor: pointer;
+        color: black;
+        font-weight: bolder;
+        font-size: 20px;
+        background-color: white;
+        padding: 10px 20px;
+        margin-top: 10px;
+        border-radius: 10px;
+        }
+       
+        button:hover{
+            background-color: black;
+            color: aliceblue;
+        }
+
+        .h3 , p {
+            font-weight: bold;
+        }
